@@ -5,6 +5,12 @@ import requests
 import re
 import json
 import sys
+import itchat.components.login
+
+def _show_mobile_login(self):
+    print('Please confirm login on your phone')
+
+itchat.components.login.Login.show_mobile_login = _show_mobile_login
 
 reload(sys)
 sys.setdefaultencoding('utf-8')
